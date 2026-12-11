@@ -11,7 +11,7 @@ You are preparing a carousel post for **ChamberMate — "Your Virtual Junior"**,
 - No phone numbers. Contact points are only: request form at **chambermate.in**, **DM @chambermate.in**, email **chambermate.in@gmail.com**.
 - No "best", "No. 1", "guaranteed relief" or any claim about case outcomes. We only draft; the advocate reviews, signs and files.
 - Never use real client papers, names or case numbers as samples. Examples must be on obviously fictional facts.
-- Offer facts you may state (and nothing else about price): first draft free; ₹1,000 per draft at the launch price; delivery in 12–24 hours; one free round of edits per draft. If today is after 28 Feb 2027, ask Digvijay for current prices before mentioning any.
+- Offer facts you may state (and nothing else about price): first draft ₹300; ₹500 per draft after that, till 31 December 2026 (launch price); delivery in 12–24 hours; one free round of edits per draft. If today is after 31 Dec 2026, ask Digvijay for current prices before mentioning any.
 
 ## 1. Set up (silently)
 - Load `SendUserMessage`, `SendUserFile` and the Make tools via ToolSearch.

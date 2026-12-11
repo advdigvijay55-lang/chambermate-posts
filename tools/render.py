@@ -164,7 +164,13 @@ def s_offer(s, d, k, dark):
     y = title(d, 200, s["title"], 80 * k, dark)
     d.rounded_rectangle([M, y + 50, W - M, y + 330], radius=26, fill=TEAL)
     d.text((M + 50, y + 85), s.get("big_label", "").upper(), font=I("SemiBold", 30), fill=(220, 238, 236))
-    d.text((M + 50, y + 118), s["big"], font=F(SERIF, 140), fill=(255, 255, 255))
+    big, bx = s["big"], M + 50
+    if big.startswith("₹"):  # the serif font has no rupee sign; draw it in Inter
+        fr = I("Bold", 120)
+        d.text((bx, y + 152), "₹", font=fr, fill=(255, 255, 255))
+        bx += d.textlength("₹", font=fr) + 6
+        big = big[1:]
+    d.text((bx, y + 118), big, font=F(SERIF, 140), fill=(255, 255, 255))
     y += 390
     for r in s.get("rows", []):
         d.text((M, y + 4), r["big"], font=I("Bold", 54 * k), fill=GOLD)
